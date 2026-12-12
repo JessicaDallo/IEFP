@@ -1,0 +1,28 @@
+Jacinto e Filhos Tech .Lda
+
+" Componentes de informática" ( Aqui enfiamos um sorriso na tua cara :P )
+
+
+
+
+
+É uma empresa dedicada á montagem de computadores personalizados, atuando num mercado onde a flexibilidade e a rapidez de resposta ás especificações do cliente são fatores críticos de sucesso.
+A empresa opera em duas vertentes complementares:
+
+-> Montagem por encomenda ( Build - to - oder) - o cliente define a configuração pretendida e a empresa adquire os componentes e procede á montagem
+
+-> Envio de peças - o cliente escolhe as peças pretendidas e a empresa envia as respetivas
+
+
+
+- O cliente acede ao site da loja, podendo ver um catálogo de componentes informáticos e encomendar unidades individuais ou listar os componentes que pretendes para uma montagem de computador
+
+- após o pagamento da encomenda é emitido o recibo e enviado ao cliente e o Gestor recebe a lista dos componentes 
+
+- o Gestor tem acesso a lista e verifica se tem stock, se houver retira do stock e envia para o cliente ou se for para montagem envia para o tecnico , se nao houver faz encomenda ao fornecedor.
+
+- o fornecedor armazena os componentes no stock
+
+- o tecnico monta o computador e envia para o controlo de qualidade , o gestor verifica e envia para o cliente ou retorna para o tecnico
+
+

@@ -1,0 +1,154 @@
+*******************************************************************************************
+******** DESCRIÇÃO LOLJA********
+*******************************************************************************************
+
+Descrição Detalhada LOLja
+Nome: Ver catálogo
+Descrição: Este use case tem por objetivo o cliente ter acesso ao catálogo de componentes da loja
+Pré-condição: Aceder a loja virtual
+Pós-condição: O cliente ter acesso ao catalogo da Loja
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome:  Encomendar componentes
+Descrição: Este use case tem por objetivo mostrar os componentes no catálogo da loja
+Pré-condição: - Aceder a loja virtual
+	      - Ver catálogo
+	      - Encomendar componentes
+Pós-condição: Visualização dos componentes realizada com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Encomendar computador
+Descrição: Este use case tem por objetivo o cliente ter acesso ao catálogo de computadores da loja
+Pré-condição: - Aceder a loja virtual
+	      - Ver catálogo
+	      - Encomendar computador
+Pós-condição: Visualização dos computadores realizada com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Pagar
+Descrição: Este use case tem por objetivo efetuar o pagamento
+Pré-condição: - Aceder a loja virtual
+	      - Ver catálogo
+	      - Fazer a escolha de um computador ou componente
+Pós-condição: Efetuar o pagamento com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Recibo
+Descrição: Este use case tem por objetivo emitir o recibo para o cliente 
+Pré-condição: - Aceder a loja virtual
+	      - Ver catálogo
+	      - Fazer a escolha de um computador ou componente
+	      - Pagar
+Pós-condição: Emissão o respectivo recibo para o cliente
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Lista de componentes
+Descrição: este use case tem por objetivo emitir a Lista de componentes requisitado pelo cliente
+Pré-condição: - Aceder a loja virtual
+	      - Ver catálogo
+	      - Fazer a escolha de um computador ou componente
+	      - Pagar
+Pós-condição: Emissão da lista de componentes para o Gestor
+
+*******************************************************************************************
+******** DESCRIÇÃO MONTAGEM ********
+*******************************************************************************************
+
+Descrição Detalhada
+Nome: Ver lista de componentes
+Descrição: Este use case tem por objetivo que a lista de componentes seja acessível para o Gestor e o Técnico
+Pré-condição: - Ser Gestor ou ser Técnico
+Pós-condição: a lista de componentes esteja acessível para o Gestor e o Técnico com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Verificar estoque de componentes
+Descrição: Este use case tem por objetivo verificar o estoque
+Pré-condição: - Ser Gestor
+Pós-condição: Stock verificado com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Encomendar componentes 
+Descrição: Este use case tem por objetivo fazer a encomenda de componentes
+Pré-condição: - Ser Gestor
+	      - Verificar stock
+Pós-condição: Realizar a encomenda de componentes para o fornecedor
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Retirar componentes do stock
+Descrição: Este use case tem por objetivo fazer a retirada dos componentes necessários do stock
+Pré-condição: - Ser Gestor
+	      - Verificar stock
+Pós-condição: Fazer a retirada dos componentes com sucesso do stock
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Levantar componentes
+Descrição: Este use case tem por objetivo o Técnico realizar o levantamento dos componentes
+Pré-condição: - Ser Técnico
+Pós-condição: Realizar o levantamento dos componentes com o Gestor
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Enviar componentes
+Descrição: Este use case tem por objetivo enviar os componentes para o cliente 
+Pré-condição: - Ser Gestor
+Pós-condição: realizar o envio de componentes para o cliente de acordo com a lista de componentes
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Montar computador 
+Descrição: Este use case tem por objetivo realizar a montagem do computador de acordo com a lista de componentes
+Pré-condição: - ser Técnico
+	      - levantar componentes
+Pós-condição: montagem realizada com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Controlo de qualidade
+Descrição: Este use case tem por objetivo a verificação de qualidade realizada pelo Técnico
+Pré-condição: - Ser Gestor, ou Técnico
+			  - ter um computador montado
+Pós-condição: realizar a avaliação de qualidade do computador
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Enviar computador 
+Descrição: Este use case tem por objetivo enviar o computador para o cliente 
+Pré-condição: - Ser Técnico, ou ser Gestor
+	      - Ter um computador montado
+	      - O computador ter de ser avaliado pelo controlo de qualidade
+Pós-condição: Realizar o envio para o cliente com sucesso
+
+---------------------------------------------------------
+
+Descrição Detalhada
+Nome: Armazenar componentes em stock
+Descrição: Este use case tem por objetivo receber os componentes do fornecedor e armazenar em stock
+Pré-condição: - Ser fornecedor
+Pós-condição: Componentes armazenados no stock corretamente
+
+---------------------------------------------------------
+
+
+

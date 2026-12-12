@@ -1,0 +1,69 @@
+
+******** TABALHO JACINTO TEC ********
+-----------------------------------------
+
+******** SISTEMA DA LOJA ********
+- cliente tem acesso ao sistema para ver o catalogo de peças, encomendar as peças, ou montagem de computador e efetua o pagamento.
+- o cliente recebe o recibo.
+- o gestor recebe a lista de componentes.
+
+******** SISTEMA DA MONTAGEM ********
+- o pedido vai para o sistema da fabrica.
+- o gestor tem acesso a lista de componentes, verifica o estoque de componentes, se houver no estoque faz o levantamento, se não requisita a peça para o fornecedor. O gestor também tem acesso ao controlo de qualidade.
+- se o pedido for apenas de componentes, o gestor verifica o estoque, ou aciona o fornecedor, recolhe o componente e envia para o cliente.
+- o fornecedor é responsável por enviar as peças, e armazenar no estoque.
+- o técnico tem acesso a lista de componentes, a montagem do computador, e a controlo de qualidade enviar para o cliente.
+
+-----------------------------------------
+
+******** DESCRIÇÃO LOLJA********
+- ver catalogo
+- encomendar componentes
+- encomendar computador 
+- pagar
+- recibo
+- lista de componentes
+
+******** DESCRIÇÃO MONTAGEM ********
+- ver lista de componentes
+- verificar estoque de componentes
+- encomendar componentes
+- retirar componentes do estoque
+- levantar componentes
+- enviar componentes
+- controlo de qualidade
+- montar computador
+- enviar computador
+- armazenar componentes em estoque
+
+-----------------------------------------
+
+******** ADICIONAR ********
+-  
+- 
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
