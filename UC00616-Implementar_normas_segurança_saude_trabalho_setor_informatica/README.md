@@ -131,9 +131,8 @@ Com base na sua tabela, na sua temática de EPI (Equipamento de Proteção Indiv
 · Fadiga ocular: O EPC deve focar no conforto visual, com iluminação adequada (evitando ofuscamento) e filtros anti-reflexo na tela. O EPI indicado é o uso de óculos de grau (caso haja prescrição médica). Organize a rotina com pausas de 10 minutos a cada 50 minutos de trabalho.
 888
 
-Espero que essas informações ajudem a completar seu trabalho com precisão técnica! Se precisar de mais algum esclarecimento, é só me perguntar.
-Bloco 2 — Segurança comportamental + Incapacidades + 11 Princípios
-1. Segurança comportamental
+# Bloco 2 — Segurança comportamental + Incapacidades + 11 Princípios
+## 1. Segurança comportamental
 
 A segurança comportamental parte do princípio de que os trabalhadores têm controlo direto sobre muitos dos comportamentos de risco que adotam (atalhos, transportar cargas excessivas, não usar EPI), mesmo quando esses comportamentos contrariam as políticas formais de SST da organização.
 Por que razão ocorrem comportamentos inseguros? (8 razões dos slides)
@@ -148,7 +147,7 @@ Complacência	A ausência de acidentes anteriores cria falsa sensação de segur
 Perceção de eficiência	Comportamentos inseguros vistos como formas mais rápidas/eﬁcazes de realizar tarefas.
 
 Ponto-chave: a segurança comportamental não substitui as medidas técnicas e organizacionais — complementa-as. O comportamento é o último elo da cadeia; se o ambiente e o posto estiverem mal concebidos, a formação comportamental não resolve.
-2. Cadeia do acidente (revisão integrada)
+## 2. Cadeia do acidente (revisão integrada)
 text
 
 Condição ambiente → Ato inseguro → Quase acidente → Acidente
@@ -172,7 +171,7 @@ Por que os quase acidentes não são reportados?
     Falta de canal acessível
 
 Ponto-chave: o quase acidente é o sinal de alarme mais barato que existe. Se for reportado e investigado, evita o acidente. Por isso os planos de segurança criam canais de reporte (ex.: alertas internos na intranet).
-3. Acidentes de trabalho — incapacidades
+## 3. Acidentes de trabalho — incapacidades
 text
 
 ACIDENTE DE TRABALHO
@@ -190,7 +189,7 @@ Distinção essencial:
 
     Doença profissional → resultado da atividade ao longo do tempo (tendinite, lombalgia, síndrome do túnel cárpico, burnout).
 
-4. Os 11 princípios gerais da prevenção
+## 4. Os 11 princípios gerais da prevenção
 Nº	Princípio	Aplicação em IT
 1	Evitar os riscos	Eliminar a fonte: substituir cabos danificados, remover obstáculos do piso.
 2	Planificar a prevenção	Integrar a SST no planeamento desde o início (novos racks, salas técnicas).
@@ -205,8 +204,8 @@ Nº	Princípio	Aplicação em IT
 11	Elaboração de instruções adequadas	Instruções claras, formação, procedimentos escritos e acessíveis.
 
 Regra prática: o perigo existe sempre (é intrínseco); o risco pode ser gerido, reduzido, eliminado ou transferido. A hierarquia de mitigação é: eliminar → substituir → proteger coletivamente → proteger individualmente → formar.
-Bloco 3 — Ergonomia + Saúde mental
-1. Posto ergonómico
+# Bloco 3 — Ergonomia + Saúde mental
+## 1. Posto ergonómico
 Elemento	Requisito
 Cadeira	Altura ajustável, encosto lombar, apoio de braços.
 Mesa	Altura adequada (~70–75 cm); cotovelos a 90°.
@@ -215,7 +214,7 @@ Teclado/rato	Teclado ergonómico; rato com punho neutro.
 Iluminação	Difusa, sem reflexos no ecrã.
 Pés	Apoiados no chão ou em apoio.
 Pausas	5–10 min a cada hora.
-2. Os 7 erros no escritório (dos slides)
+## 2. Os 7 erros no escritório (dos slides)
 
     Mesa muito alta — prejudica ombros e braços; cotovelos devem estar a 90°.
 
@@ -231,20 +230,20 @@ Pausas	5–10 min a cada hora.
 
     Pescoço inclinado para falar ao telefone — usar auscultador/headset; evita lesões cervicais.
 
-3. Pausas e exercícios
+## 3. Pausas e exercícios
 Norma "20-20-20"
 
     A cada 20 minutos, olhar para algo a 20 pés (≈ 6 m) durante 20 segundos.
 
     Reduz fadiga ocular e secura.
 
-Alongamentos
+### Alongamentos
 
     Exercícios de alongamento das mãos, pescoço e costas a cada hora.
 
     Sequência típica: extensão dos dedos e punhos, flexão dos dedos, rotação de ombros e pescoço, flexão da perna e extensão das costas.
 
-Principais lesões em IT
+### Principais lesões em IT
 
     Síndrome do túnel cárpico (compressão do nervo mediano no punho)
 
@@ -254,9 +253,9 @@ Principais lesões em IT
 
     Fadiga visual (astenopia)
 
-Ponto-chave: prevenir custa minutos por dia; tratar custa semanas de afastamento.
-4. Saúde mental
-Burnout — sinais de alerta
+### Ponto-chave: prevenir custa minutos por dia; tratar custa semanas de afastamento.
+## 4. Saúde mental
+### Burnout — sinais de alerta
 
     Exaustão emocional persistente
 
@@ -266,7 +265,7 @@ Burnout — sinais de alerta
 
     Sintomas físicos: insónias, dores de cabeça, alterações de apetite
 
-Fatores de risco em contexto IT
+### Fatores de risco em contexto IT
 
     Prazos apertados e pressão contínua
 
@@ -278,7 +277,7 @@ Fatores de risco em contexto IT
 
     Conflito trabalho-família (disponibilidade permanente)
 
-Prevenção
+### Prevenção
 
     Pausas regulares e respeito pelos horários
 
@@ -290,9 +289,9 @@ Prevenção
 
     Cultura de reporte sem represálias
 
-Nota: os fatores psicossociais são explicitamente referidos no princípio nº 6 dos 11 princípios da prevenção — não são "menos importantes" que os riscos físicos.
-Bloco 4 — Planos de segurança + Infraestruturas
-1. Plano de segurança do estabelecimento
+<Nota: os fatores psicossociais são explicitamente referidos no princípio nº 6 dos 11 princípios da prevenção — não são "menos importantes" que os riscos físicos.>
+# Bloco 4 — Planos de segurança + Infraestruturas
+## 1. Plano de segurança do estabelecimento
 
 As medidas do plano devem funcionar como respostas práticas e tecnicamente fundamentadas aos perigos identificados, garantindo ambientes de trabalho organizados e previsíveis. Em contexto informático, distribuem-se por 4 grandes domínios:
 Domínio	Exemplos
@@ -300,14 +299,14 @@ Medidas de proteção coletiva	Sistemas de ventilação adequados, barreiras fí
 Medidas de proteção individual	EPI pertinentes em operações específicas: luvas antiestáticas, calçado antiderrapante, óculos de proteção.
 Medidas organizacionais	Delimitação de acessos, formação sistemática, regras claras sobre intervenções em equipamentos energizados, protocolos de reporte.
 Medidas técnicas	Inspeções periódicas, manutenção preventiva de UPS e servidores, monitorização de temperatura, verificação de integridade da cablagem.
-2. Plano de prevenção de acidentes — checklist antes de operações técnicas
+## 2. Plano de prevenção de acidentes — checklist antes de operações técnicas
 Elemento a verificar	Pergunta orientadora	Estado
 Área de trabalho livre	Estão presentes obstáculos, cabos soltos ou equipamentos no piso?	☐ Sim ☐ Não
 Estado dos equipamentos	Há sinais de desgaste, ruído anormal ou aquecimento?	☐ Sim ☐ Não
 Iluminação	A luminosidade é suficiente para o tipo de intervenção?	☐ Sim ☐ Não
 Postura e ergonomia	O técnico consegue manter uma postura estável?	☐ Sim ☐ Não
 Ferramentas	As ferramentas estão limpas, íntegras e adequadas?	☐ Sim ☐ Não
-3. Plano de prevenção de incêndios — checklist em salas técnicas
+## 3. Plano de prevenção de incêndios — checklist em salas técnicas
 Elemento crítico	Ação preventiva	Estado
 Cablagem organizada	Verificar se não existem cabos comprimidos ou enrolados	☐ Conforme
 Ventilação	Garantir fluxo adequado e ausência de obstruções	☐ Conforme
@@ -315,21 +314,21 @@ Temperatura	Avaliar se os valores se mantêm estáveis	☐ Conforme
 Extintores adequados	Confirmar presença de extintores CO₂ ou pó químico apropriado	☐ Conforme
 Materiais inflamáveis	Remover embalagens, papéis ou líquidos próximos de equipamentos	☐ Conforme
 
-Nota: em datacenters, a extinção por gás inerte é preferível à água (danifica equipamentos). Extintores CO₂ são adequados para equipamentos elétricos.
-4. Plano de evacuação — sinalização essencial
+<Nota: em datacenters, a extinção por gás inerte é preferível à água (danifica equipamentos). Extintores CO₂ são adequados para equipamentos elétricos.>
+## 4. Plano de evacuação — sinalização essencial
 Tipo de sinalização	Finalidade	Local ideal
 Saída de emergência	Guiar a direção do fluxo	Corredores, portas técnicas
 Pictograma de escada	Assinalar troços verticais	Acesso a pisos superiores/inferiores
 Ponto de encontro	Convergência e controlo	Exterior do edifício
 Extintores e alarmes	Apoio à intervenção inicial	Proximidade de salas técnicas
-5. Plano contra roubos — controlo de equipamentos portáteis
+## 5. Plano contra roubos — controlo de equipamentos portáteis
 Elemento a verificar	Pergunta-chave	Estado
 Armazenamento seguro	O equipamento foi guardado em local trancado?	☐ Sim ☐ Não
 Registo documental	O levantamento foi registado?	☐ Sim ☐ Não
 Supervisão	O dispositivo nunca foi deixado sem vigilância?	☐ Sim ☐ Não
 Transporte	Foram utilizadas medidas de transporte seguro?	☐ Sim ☐ Não
-6. Boas práticas de infraestruturas
-Cabling management
+## 6. Boas práticas de infraestruturas
+### Cabling management
 
     Cabos organizados em calhas e etiquetados.
 
@@ -339,7 +338,7 @@ Cabling management
 
     Evitar cabos comprimidos ou enrolados (risco de sobreaquecimento).
 
-Racks
+### Racks
 
     Corredores de circulação livres.
 
@@ -349,7 +348,7 @@ Racks
 
     Inspeções periódicas e manutenção preventiva.
 
-Ventilação e controlo térmico
+### Ventilação e controlo térmico
 
     ASHRAE Thermal Guidelines — recomendações de temperatura e humidade.
 
@@ -357,7 +356,7 @@ Ventilação e controlo térmico
 
     Monitorização contínua de temperatura; alarmes para desvios.
 
-Prevenção de incêndios
+### Prevenção de incêndios
 
     Extintores adequados (CO₂/pó químico).
 
@@ -367,8 +366,8 @@ Prevenção de incêndios
 
     Remoção de materiais inflamáveis próximos de equipamentos.
 
-Bloco 5 — Equipamento + Datacenters + Direitos/deveres
-1. Antes de abrir um PC — procedimentos de segurança
+# Bloco 5 — Equipamento + Datacenters + Direitos/deveres
+## 1. Antes de abrir um PC — procedimentos de segurança
 Passo	Procedimento
 1. Desligar da corrente	Remover cabo de alimentação; nunca abrir com o equipamento energizado.
 2. Descarga eletrostática (ESD)	Usar pulseira anti-estática ligada a ponto de terra; tocar na chapa do chassis antes de manusear componentes.
@@ -381,7 +380,7 @@ Passo	Procedimento
 EPI relevante: pulseira anti-estática, luvas antiestáticas, óculos de proteção (em operações com risco de projeção).
 
 EPC relevante: tapete anti-estático, ventilação, sinalização, barreiras físicas.
-2. Movimentação manual de cargas
+## 2. Movimentação manual de cargas
 Regra	Aplicação
 Avaliar a carga	Servidor de 40 kg → não levantar sozinho.
 Regra das 2 pessoas	Cargas excessivas → pedir ajuda.
@@ -390,7 +389,7 @@ Equipamento auxiliar	Carrinho, empilhador, cintas.
 EPI	Calçado antiderrapante, luvas.
 
 Risco associado: entorse, lombalgia, hérnia discal. Norma: DL 50/2005 (equipamentos de trabalho) + princípios gerais de prevenção.
-3. Controlo ambiental de datacenter
+## 3. Controlo ambiental de datacenter
 Parâmetro	Recomendação	Norma
 Temperatura	Faixa recomendada pela ASHRAE (tipicamente 18–27 °C, com margens)	ASHRAE Thermal Guidelines
 Humidade	Controlo para evitar condensação e eletricidade estática	ASHRAE
@@ -400,8 +399,8 @@ Cablagem	Organizada, etiquetada, sem cabos comprimidos	Cabling management
 Extinção	Gás inerte (datacenters); CO₂/pó (salas técnicas)	Regulamentos de incêndio
 
 Riscos: sobreaquecimento, avaria de equipamentos, curto-circuitos, incêndio. Medidas: monitorização contínua, alarmes, manutenção preventiva de UPS e servidores, inspeções periódicas.
-4. Direitos e deveres do trabalhador (Lei 102/2009)
-Direitos
+## 4. Direitos e deveres do trabalhador (Lei 102/2009)
+### Direitos
 
     Receber formação adequada em SST
 
@@ -417,7 +416,7 @@ Direitos
 
     Usar EPI fornecido gratuitamente pelo empregador
 
-Deveres
+### Deveres
 
     Cumprir as normas e procedimentos de SST
 
@@ -431,7 +430,7 @@ Deveres
 
     Zelar pela sua própria segurança e pela de terceiros
 
-Deveres do empregador
+### Deveres do empregador
 
     Garantir condições de SST em todos os aspetos relacionados com o trabalho
 
@@ -445,7 +444,7 @@ Deveres do empregador
 
     Reportar acidentes de trabalho
 
-5. Síntese integradora dos 5 blocos
+## 5. Síntese integradora dos 5 blocos
 Bloco	Conceitos-chave
 1	Perigo vs risco; avaliação de risco; EPI vs EPC; acidente vs doença profissional; legislação-base (Lei 102/2009, DL 347/93, Portaria 989/93, DL 50/2005, ISO 45001); normativos IT (EN 50110, Diretiva 90/270/CEE, ASHRAE, cabling management).
 2	Segurança comportamental (8 razões); cadeia do acidente; quase acidente; IT/IP e subcategorias; 11 princípios gerais da prevenção (EPC > EPI).
