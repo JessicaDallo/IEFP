@@ -453,4 +453,3 @@ Bloco	Conceitos-chave
 5	Antes de abrir um PC (ESD, desligar, ferramentas); movimentação de cargas; controlo ambiental de datacenter; direitos e deveres (Lei 102/2009).
 
 Fio condutor: o perigo é intrínseco; o risco gere-se. A proteção coletiva vem primeiro; o comportamento é o último elo — mas é o que exige cultura, formação e supervisão coerente. O quase acidente é o sinal de alarme mais barato: reportar é prevenir.
-ao
